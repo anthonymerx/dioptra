@@ -5,7 +5,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const out = path.resolve(process.argv[2] ?? "/tmp/dioptra-flow-hosted"),
-  base = "https://antonsoo.github.io/dioptra/";
+  base = "https://anthonymerx.github.io/dioptra/";
 await mkdir(out, { recursive: true });
 const build = JSON.parse(await readFile("docs/flow/build.json", "utf8"));
 const report = {

@@ -11,7 +11,7 @@ import tempfile
 import unicodedata
 import xml.etree.ElementTree as ET
 
-NOTICE='Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/antonsoo/dioptra)'
+NOTICE='Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/dioptra)'
 
 parser=argparse.ArgumentParser()
 parser.add_argument('directory',type=Path)

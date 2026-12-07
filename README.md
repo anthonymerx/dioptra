@@ -4,7 +4,7 @@
 tunnel, collect water against time, calibrate a distance counter by trial, and
 compare Frontinus’s Latin pipe measurements with a controlled opening experiment.
 
-[Workshop](https://antonsoo.github.io/dioptra/) · [Code: PolyForm Noncommercial](LICENSE) ·
+[Workshop](https://anthonymerx.github.io/dioptra/) · [Code: PolyForm Noncommercial](LICENSE) ·
 [Greek text and source licenses](public/sources/NOTICES.txt) ·
 [Frontinus notices](public/sources/frontinus/NOTICES.txt) · [Model](docs/model.md)
 
@@ -23,7 +23,7 @@ A quinaria’s probable name counts five quarter-digits across its diameter. The
 ten-pipe doubles that diameter and the printed text reports four quinariae.
 The name, the opening area and actual delivery are separate quantities.
 
-[Try the pipe-opening workshop](https://antonsoo.github.io/dioptra/calix.html).
+[Try the pipe-opening workshop](https://anthonymerx.github.io/dioptra/calix.html).
 ![A doubled opening and equal model delivery at one-sixteenth the head](docs/assets/calix-desktop.png)
 
 Double a diameter, substitute four small openings, then lower the head to
@@ -55,7 +55,7 @@ a worm advancing one tooth per turn, then asks the operator to test the ratio.
 His supposed trial takes **twenty turns** to move a **thirty-tooth** wheel
 through one complete revolution. The distance written on its dial must change.
 
-Open the [calibration workshop](https://antonsoo.github.io/dioptra/counter.html),
+Open the [calibration workshop](https://anthonymerx.github.io/dioptra/counter.html),
 or run locally using the quickstart below.
 
 ![Completed twenty-turn trial and the measured distance graduation](docs/assets/counter-calibration.png)
@@ -90,7 +90,7 @@ four-room production edition saves all of its sources offline.
 
 ## Water needs a clock
 
-The [water-collection workshop](https://antonsoo.github.io/dioptra/flow.html)
+The [water-collection workshop](https://anthonymerx.github.io/dioptra/flow.html)
 reads **Dioptra 31**. Two equal stream sections collect
 9.6 and 28.8 litres in twenty chosen modern seconds. Change the second flow
 halfway through: the total becomes 19.2 litres, and the first ten seconds now
@@ -176,7 +176,7 @@ after its footer confirms the complete current edition.
 With Node.js 24 or newer:
 
 ```sh
-git clone https://github.com/antonsoo/dioptra.git && cd dioptra
+git clone https://github.com/anthonymerx/dioptra.git && cd dioptra
 npm ci
 npm run dev
 ```
@@ -235,7 +235,7 @@ source-image, printed-reading and previous-edition upgrade evidence.
 
 ## Limits, contribution and licensing
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`1c69ef5`](https://github.com/antonsoo/dioptra/tree/1c69ef5) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`1c69ef5`](https://github.com/anthonymerx/dioptra/tree/1c69ef5) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 This is a planar interpretation of a textual construction, not an archaeological
 reconstruction, elevation survey, error model for a real instrument, geological
