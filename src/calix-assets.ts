@@ -20,5 +20,5 @@ export const CALIX_ASSETS: Record<string, string> = {
   "sources/frontinus/manifest.json":
     "d74332b0431b026472d41d53ca70daaec75f191b27465047585eabd1ebdc1ae5",
   "sources/frontinus/NOTICES.txt":
-    "605409029299ba7439f09dd5fd29819664c749a578017c35f9f890002b57f203",
+    "e0b34cc1df7bf35c0f7af1c4261d524465d7aa8388b2656466a7b96652552619",
 };
