@@ -45,7 +45,8 @@ requests and prints with a separate sheet for each source page.
 
 [Source and model](docs/calix-model.md) · [Review](docs/calix-review.md) ·
 [Publication review](docs/calix-publication.md) ·
-[Saved reading](examples/calix-reading.html) · [13-page PDF](examples/calix-reading.pdf) ·
+[Saved reading](examples/calix-reading.html) ·
+[Reopen these settings](https://anthonymerx.github.io/dioptra/calix.html?rig=10.1.1.1&read=7&trials=10.1.16.1%3B5.4.16.1%3B10.1.1.1%3B5.1.64.1#cx-workshop) · [13-page PDF](examples/calix-reading.pdf) ·
 [Trial CSV](examples/calix-trials.csv) · [Openings SVG](examples/calix-openings.svg).
 
 ## Count the teeth. Then measure.
